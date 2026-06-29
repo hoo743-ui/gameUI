@@ -30,7 +30,9 @@
       "mcp__claude_ai_Notion__notion-get-teams",
       "mcp__claude_ai_Notion__notion-fetch",
       "Bash(Out-File -FilePath \"C:\\\\Users\\\\LG\\\\UI\\\\pdf_content.txt\" -Encoding utf8)",
-      "Bash(Get-Content \"C:\\\\Users\\\\LG\\\\UI\\\\pdf_content.txt\" -Encoding utf8)"
+      "Bash(Get-Content \"C:\\\\Users\\\\LG\\\\UI\\\\pdf_content.txt\" -Encoding utf8)",
+      "PowerShell($staged = git diff --cached --name-only; \"Library staged: \" + \\(\\($staged | Select-String '^Library/'\\) | Measure-Object\\).Count; \"Logs staged: \" + \\(\\($staged | Select-String '^Logs/'\\) | Measure-Object\\).Count; \"Assets staged: \" + \\(\\($staged | Select-String '^Assets/'\\) | Measure-Object\\).Count)",
+      "PowerShell(git *)"
     ]
   }
 }

@@ -161,7 +161,7 @@ GameEvents.OnPlayerDied += HandlePlayerDied;
   - UltimateWeaponUnlocked[5], StartingWeaponIndex
 - [x] Editor 유틸: ShopPanelCreator.cs / FullWireSetup.cs / MonsterCollectionWire.cs
 - [x] 전체 씬 Inspector 연결 검증 완료 (2026-05-28)
-- [x] Build Settings 씬 등록 완료 (Index 0~4)
+- [x] Build Settings 씬 등록 완료 (Title=0 / MainMenu=1 / Result=2 / Collection=3 / Cutscene=4)
 - [x] UI 최종 개선 (2026-05-29)
   - [x] `ButtonEffect.cs` — 버튼 hover/click 스케일 애니메이션 (원하는 버튼에 Add Component)
   - [x] `CountUpText.cs` — 숫자/시간 카운트업 유틸
@@ -172,6 +172,17 @@ GameEvents.OnPlayerDied += HandlePlayerDied;
   - [x] `ShopPanelUI.cs` → `Scripts/UI/MainMenu/` 로 이동
   - [x] `MonsterItem.prefab` 삭제 (구버전)
   - [x] `GameDataManager.SetLastGameResult()` 추가 — merge 팀원 연동 창구
+- [x] GitHub 연동 & 프로젝트 정리 (2026-06-29)
+  - [x] 원격 저장소 연결: `https://github.com/hoo743-ui/gameUI.git` (`main` 브랜치)
+  - [x] `.gitignore` 추가 (Unity 표준 — `Library/`, `Logs/`, `UserSettings/`, `*.csproj/*.sln` 등 자동 생성물 제외)
+  - [x] 쓰레기 파일 정리 (실행에 영향 없음 확인 후 삭제)
+    - `pdf_content.txt` (루트) — 기획서 PDF 텍스트 덤프 임시파일
+    - `Assets/Scenes/SampleScene.unity` — Unity 기본 샘플 씬 (코드 참조 0건 확인)
+    - `Assets/_Recovery/` — Unity 자동 복구 백업본 (`0.unity` 등)
+    - `Assets/Screenshots/` — 개발 중 캡처본
+  - [x] `EditorBuildSettings`에서 SampleScene 항목 제거 → `Title`이 시작 씬(Index 0)이 됨
+  - [x] `.gitignore`에 Screenshots/_Recovery/pdf_content.txt 패턴 추가 (재발 방지)
+  - 참고: `Assets/Editor/` 셋업 스크립트는 컴파일/재사용 위해 **삭제하지 않고 그대로 보관**
 - [ ] Cutscene 씬 생성 (기획서 대기 중 — 보류)
 
 ### ⚠️ 현재 알려진 제한사항
@@ -191,3 +202,11 @@ GameEvents.OnPlayerDied += HandlePlayerDied;
 - **OS**: Windows / **Unity**: 6000.3.7f1 / **렌더**: URP 2D / **입력**: New Input System
 - **프로젝트 경로**: `C:\Users\LG\UI\`
 - **MCP 도구**: Unity MCP 사용 가능
+- **GitHub 저장소**: `https://github.com/hoo743-ui/gameUI` (`main` 브랜치)
+
+### 📤 작업물 깃허브에 올리는 법 (수정 후 3줄)
+```bash
+git add -A                       # 변경된 파일 전부 담기
+git commit -m "수정 내용 설명"     # 메시지와 함께 저장
+git push                         # 깃허브에 업로드
+```
