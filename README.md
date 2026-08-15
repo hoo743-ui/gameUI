@@ -1,6 +1,6 @@
-# GameUI — Unity UI/UX Project
+# GameUI — Unity UI/UX
 
-> 넥슨 연계 취업동아리에서 제작한 몬스터 컬렉션 게임의 **아웃게임 UI/UX** 구현 프로젝트입니다.
+> 넥슨 연계 취업동아리 프로젝트에서 담당한 몬스터 컬렉션 게임의 **아웃게임 UI/UX** 구현
 
 ## Overview
 
@@ -14,7 +14,7 @@
 - Monster Collection UI 구현
 - UI 흐름과 사용자 경험 개선
 
-## Key Features
+## Key Implementations
 
 ### Bootstrap Manager
 
@@ -49,3 +49,7 @@ ProjectSettings/
 ## Context
 
 학교 취업동아리 주관 넥슨 연계 프로그램의 프로젝트로, 게임의 아웃게임 UI 레이어를 담당했습니다.
+
+## Safety
+
+이 README 변경은 **문서만 수정**합니다. 기존 Unity Assets, Scripts, Packages, ProjectSettings 및 런타임 동작은 변경하지 않았습니다.
